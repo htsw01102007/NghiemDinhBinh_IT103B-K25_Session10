@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="btth.js"></script>
+</head>
+<body>
+    
+</body>
+</html>
+
+function readAllStudents() {
+
+  let result = "===== ALL STUDENTS =====\n";
+  result += "-".repeat(50) + "\n";
+
+  if (students.length === 0) {
+    result += "No records found.";
+  } else {
+    students.forEach(s => {
+      result += `ID: ${s.id} | Name: ${s.name} | Age: ${s.age} | GPA: ${s.gpa} | Status: ${s.status}\n`;
+    });
+    result += "-".repeat(50);
+    result += `\nTotal: ${students.length} student(s)`;
+  }
+
+  alert(result);
+}
